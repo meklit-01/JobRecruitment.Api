@@ -1,0 +1,93 @@
+using JobRecruitment.Api.Services.Interfaces;
+using JobRecruitment.Models;
+using JobRecruitment.Data;
+using JobRecruitment.Api.DTOs.User;
+
+namespace JobRecruitment.Api.Services.Implementations;
+
+public class UserService : IUserService
+{
+    private readonly InMemoryDataStore _store;
+
+    public UserService(InMemoryDataStore store)
+    {
+        _store = store;
+    }
+
+    //Create a new user
+    public UserResponseDto CreateUser(CreateUserDto dto)
+    {
+        var user = new Users
+        {
+            Id = _store.Users.Count == 0
+                ? 1
+                : _store.Users.Max(u => u.Id) + 1,
+
+            FullName = dto.FullName,
+            Email = dto.Email,
+            // Temporary: password hashing will be implemented
+            // when we build authentication.
+            PasswordHash = dto.Password,
+            Role = "Applicant",
+            CreatedAt = DateTime.UtcNow
+
+        };
+        _store.Users.Add(user);
+        return MapToResponseDto(user);
+    }
+
+    //Get all users
+    public List<UserResponseDto> GetAllUsers()
+    {
+        return _store.Users
+            .Select(MapToResponseDto)
+            .ToList();
+    }
+
+    //Get a user by Id
+    public UserResponseDto? GetUserById(int id)
+    {
+        var user = _store.Users.FirstOrDefault(u => u.Id == id);
+
+        if(user is null)
+            return null;
+        return MapToResponseDto(user);
+    }
+
+    //Update an existing user
+    public UserResponseDto? UpdateUser(int id, UpdateUserDto dto)
+    {
+        var user = _store.Users.FirstOrDefault(u => u.Id == id);
+
+        if (user is null)
+            return null;
+        user.FullName = dto.FullName;
+        user.Email = dto.Email;
+
+        return MapToResponseDto( user);
+    }
+    //Delete a user
+    public bool DeleteUser(int id)
+    {
+        var user = _store.Users.FirstOrDefault(u => u.Id == id);
+
+        if (user is null)
+            return false;
+
+        _store.Users.Remove(user);
+
+        return true;
+    }
+
+    //Convert user model into UserResponseDto
+    private static UserResponseDto MapToResponseDto(Users user)
+    {
+        return new UserResponseDto(
+            user.Id,
+            user.FullName,
+            user.Email,
+            user.Role,
+            user.CreatedAt
+            );
+    }
+}
