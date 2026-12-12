@@ -8,10 +8,12 @@ namespace JobRecruitment.Api.Services.Implementations;
 public class UserService : IUserService
 {
     private readonly InMemoryDataStore _store;
+    private readonly IPasswordHasherService _passwordHasher;
 
-    public UserService(InMemoryDataStore store)
+    public UserService(InMemoryDataStore store, IPasswordHasherService passwordHasher)
     {
         _store = store;
+        _passwordHasher = passwordHasher;
     }
 
     //Create a new user
@@ -27,7 +29,7 @@ public class UserService : IUserService
             Email = dto.Email,
             // Temporary: password hashing will be implemented
             // when we build authentication.
-            PasswordHash = dto.Password,
+            PasswordHash = _passwordHasher.HashPassword(dto.Password),
             Role = "Applicant",
             CreatedAt = DateTime.UtcNow
 
