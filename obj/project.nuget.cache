@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mSRCawwQZ+A=",
+  "dgSpecHash": "n/1aCSXGp3A=",
   "success": true,
-  "projectFilePath": "C:\\Users\\USER\\Desktop\\jobrecruitment.Api\\JobRecruitment.Api.csproj",
+  "projectFilePath": "C:\\Users\\USER\\Desktop\\JobRecruitment.Api\\JobRecruitment.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\USER\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
     "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",

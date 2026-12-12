@@ -35,3 +35,16 @@ C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\JobRecruitment.Api.ge
 C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\ref\JobRecruitment.Api.dll
 C:\Users\USER\Desktop\JobRecruitment.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\USER\Desktop\JobRecruitment.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\USER\Desktop\JobRecruitment.Api\bin\Debug\net10.0\JobRecruitment.Api.staticwebassets.runtime.json
+C:\Users\USER\Desktop\JobRecruitment.Api\bin\Debug\net10.0\JobRecruitment.Api.runtimeconfig.dev.json
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\compressed\e0tw50co5v-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\compressed\u29pvu3wgy-{0}-7tggfkz0hi-7tggfkz0hi.gz
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\compressed\s5afki02aw-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\USER\Desktop\JobRecruitment.Api\obj\Debug\net10.0\compressed\pkq0oqp11r-{0}-s4lgjzma9z-s4lgjzma9z.gz

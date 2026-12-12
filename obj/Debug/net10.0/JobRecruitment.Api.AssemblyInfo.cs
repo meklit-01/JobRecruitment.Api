@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b701889189473a26d3d39f0a3487aab752353e9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c4d75fb30f2f9da1c5000d76337c8dfef08ffba")]
 [assembly: System.Reflection.AssemblyProductAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
