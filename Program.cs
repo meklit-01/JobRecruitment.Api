@@ -1,6 +1,7 @@
 using JobRecruitment.Api.Services.Implementations;
 using JobRecruitment.Api.Services.Interfaces;
 using JobRecruitment.Data;
+using JobRecruitment.Api.Configuration;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,6 +9,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.Configure<JwtSettings>(
+    builder.Configuration.GetSection("Jwt")
+    );
+builder.Services.AddScoped<ITokenService, TokenService>();
 
 //Register application services
 //All services receive the same sigleton data store.

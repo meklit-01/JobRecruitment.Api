@@ -57,10 +57,18 @@ public class UsersController : ControllerBase
     [HttpPost]
     public ActionResult<UserResponseDto> CreateUser(CreateUserDto dto)
     {
-        var createdUser = _userService.CreateUser(dto);
+        try
+        {
+            var createdUser = _userService.CreateUser(dto);
 
-        return CreatedAtAction(nameof(GetUserById),
-            new { id = createdUser.Id },
-            createdUser);
+            return CreatedAtAction(
+                nameof(GetUserById),
+                new { id = createdUser.Id },
+                createdUser);
+        }
+        catch(InvalidOperationException ex)
+        {
+            return Conflict(new {massage = ex.Message});
+        }
     }
 }

@@ -19,6 +19,15 @@ public class UserService : IUserService
     //Create a new user
     public UserResponseDto CreateUser(CreateUserDto dto)
     {
+        //Check whether the email already exists
+
+        var emailExists = _store.Users.Any(u=> u.Email.Equals(dto.Email, StringComparison.OrdinalIgnoreCase));
+
+        if (emailExists)
+        {
+            throw new InvalidOperationException("Email is already registered.");
+        }
+        
         var user = new Users
         {
             Id = _store.Users.Count == 0
@@ -27,9 +36,9 @@ public class UserService : IUserService
 
             FullName = dto.FullName,
             Email = dto.Email,
-            // Temporary: password hashing will be implemented
-            // when we build authentication.
             PasswordHash = _passwordHasher.HashPassword(dto.Password),
+
+            //Public registration always creates an Applicant
             Role = "Applicant",
             CreatedAt = DateTime.UtcNow
 

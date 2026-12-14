@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aa688cae-6c3f-4955-89b7-41e5ae514c7f")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ccb2a631678f6a90d152aa2efcfa6425ba85f2a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6beaaa8a016d665769b923aae1d722565406f23d")]
 [assembly: System.Reflection.AssemblyProductAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JobRecruitment.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
