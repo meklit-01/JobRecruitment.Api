@@ -2,11 +2,13 @@ using Microsoft.AspNetCore.Mvc;
 using JobRecruitment.Api.Services.Implementations;
 using JobRecruitment.Api.Services.Interfaces;
 using JobRecruitment.Api.DTOs.Jobs;
+using Microsoft.AspNetCore.Authorization;
 
 namespace JobRecruitment.Api.Contollers;
 
 [ApiController]
 [Route("api/v1/[controller]")]
+
 public class JobController : ControllerBase
 {
     private readonly IJobService _jobService;
@@ -32,7 +34,7 @@ public class JobController : ControllerBase
             return NotFound();
         return Ok(job);
     }
-
+    [Authorize(Roles = "HR,Admin")]
     [HttpPost]
     public ActionResult<JobResponseDto> CreateJob(CreateJobDto dto)
     {
@@ -44,7 +46,7 @@ public class JobController : ControllerBase
             createdJob
             );
     }
-
+    [Authorize(Roles = "HR,Admin")]
     [HttpPut("{id}")]
 
     public ActionResult<JobResponseDto> UpdateJob(
@@ -58,7 +60,7 @@ public class JobController : ControllerBase
 
         return Ok(updateJob);
     }
-
+    [Authorize(Roles = "Admin")]
     [HttpDelete("{id}")]
     public IActionResult DeleteJob(int id)
     {

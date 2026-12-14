@@ -26,7 +26,7 @@ public class AuthController : ControllerBase
         if (result is null)
             return Unauthorized(new
             {
-                message = "Invalid email ot password."
+                message = "Invalid email or password."
             });
         return Ok(result);
     }
