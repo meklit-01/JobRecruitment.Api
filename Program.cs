@@ -1,5 +1,5 @@
-using JobRecruitment.Api.Services.Implementations;
 using JobRecruitment.Api.Services.Interfaces;
+using JobRecruitment.Api.Services.Implementations;
 using JobRecruitment.Data;
 using JobRecruitment.Api.Configuration;
 
@@ -20,6 +20,10 @@ builder.Services.AddSingleton<InMemoryDataStore>();
 builder.Services.AddScoped<IJobService, JobService>();
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<IPasswordHasherService, PasswordHasherService>();
+
+// Authentication services
+builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<ITokenService, TokenService>();
 
 var app = builder.Build();
 
