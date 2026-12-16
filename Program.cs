@@ -45,6 +45,7 @@ builder.Services.AddScoped<IPasswordHasherService, PasswordHasherService>();
 // Authentication services
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<ITokenService, TokenService>();
+builder.Services.AddScoped<IApplicantProfileService, ApplicantProfileService>();
 
 //Register authentication
 
