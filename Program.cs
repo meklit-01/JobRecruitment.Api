@@ -41,6 +41,10 @@ builder.Services.AddSingleton<InMemoryDataStore>();
 builder.Services.AddScoped<IJobService, JobService>();
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<IPasswordHasherService, PasswordHasherService>();
+builder.Services.AddScoped<IJobApplicationService, JobApplicationService>();
+builder.Services.AddScoped<ICvFileService, CvFileService>();
+builder.Services.AddScoped<ICvStorageService, CvStorageService>();
+
 
 // Authentication services
 builder.Services.AddScoped<IAuthService, AuthService>();

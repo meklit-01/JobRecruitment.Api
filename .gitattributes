@@ -1,0 +1,7 @@
+# Ignore third-party libraries and build outputs
+wwwroot/lib/** linguist-vendored
+node_modules/** linguist-vendored
+*.min.js linguist-vendored
+
+# Or ignore an entire frontend folder if you only want C# counted
+ClientApp/** linguist-vendored
